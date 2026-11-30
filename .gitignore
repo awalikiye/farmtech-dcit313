@@ -1,0 +1,5 @@
+data/raw/
+*.pdf
+__pycache__/
+*.pyc
+.env

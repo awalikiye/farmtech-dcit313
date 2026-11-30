@@ -1,0 +1,4 @@
+case_id,input_scenario,expected_outcome_or_reference,observed_agent_action,correct_or_failure_type
+T001,,,,
+T002,,,,
+T003,,,,

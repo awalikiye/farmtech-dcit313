@@ -1,0 +1,5 @@
+# Planned dependencies. Pin exact versions (pip freeze) once installed.
+numpy
+scikit-learn
+pillow
+imagehash
